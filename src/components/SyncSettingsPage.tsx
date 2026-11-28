@@ -234,6 +234,11 @@ export default function SyncSettingsPage() {
           </div>
         )}
       </section>
+      <a className="sync-privacy-link"
+         href="https://wazabii8.github.io/noptis-studio/privacy.html"
+         hrefLang="en" target="_blank" rel="noopener noreferrer">
+        {t("privacyPolicy")}
+      </a>
 
       {conflicts.length > 0 && (
         <section className="studio-card sync-conflicts" aria-labelledby="sync-conflicts-heading">

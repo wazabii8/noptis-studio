@@ -21,7 +21,7 @@ export default defineConfig({
         theme_color: "#ffffff",
         background_color: "#ffffff",
         display: "standalone",
-        orientation: "portrait",
+        orientation: "landscape",
         id: "/noptis-studio/",
         start_url: "/noptis-studio/",
         scope: "/noptis-studio/",

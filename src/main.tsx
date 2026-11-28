@@ -8,8 +8,10 @@ import { LocaleProvider } from "@/i18n/LocaleProvider";
 import { registerGoatCounter } from "@/lib/analytics";
 
 import { startSynchronization } from "./lib/synchronization";
+import { sizeInstalledWindowsAppOnFirstLaunch } from "./lib/installedWindow";
 
 async function start() {
+  sizeInstalledWindowsAppOnFirstLaunch();
   const synchronization = startSynchronization().catch(() => {});
   if (location.search || location.hash.includes("=")) await synchronization;
   registerGoatCounter();
