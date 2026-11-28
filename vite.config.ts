@@ -16,7 +16,7 @@ export default defineConfig({
 
       manifest: {
         name: appName,
-        short_name: "NOPTIS",
+        short_name: appName,
         description: appName,
         theme_color: "#ffffff",
         background_color: "#ffffff",
