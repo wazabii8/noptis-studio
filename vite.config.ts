@@ -4,6 +4,8 @@ import tailwindcss from "@tailwindcss/vite";
 import { VitePWA } from "vite-plugin-pwa";
 import path from "path";
 
+const appName = "NOPTIS Studio";
+
 export default defineConfig({
   plugins: [
     tailwindcss(),
@@ -13,9 +15,9 @@ export default defineConfig({
       injectRegister: false,
 
       manifest: {
-        name: "Noptis Studio",
-        short_name: "Noptis Studio",
-        description: "Noptis Studio",
+        name: appName,
+        short_name: "NOPTIS",
+        description: appName,
         theme_color: "#ffffff",
         background_color: "#ffffff",
         display: "standalone",

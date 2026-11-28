@@ -125,7 +125,7 @@
   "syncSyncing": "Synkroniserar…",
   "syncOffline": "Offline. Ändringar sparas på den här enheten.",
   "syncError": "Synkroniseringen behöver åtgärdas",
-  "syncOtherWindow": "Synkronisering hanteras i ett annat Noptis Studio-fönster eller en annan flik.",
+  "syncOtherWindow": "Synkronisering hanteras i ett annat NOPTIS Studio-fönster eller en annan flik.",
   "syncUnsupportedBrowser": "Den här webbläsaren kan inte samordna synkronisering mellan fönster.",
   "syncAuthReturn": "Auktoriseringen återvände inte till fönstret där den startades. Öppna Synkronisering där och försök igen.",
   "syncAuthDenied": "Auktoriseringen avbröts eller nekades.",

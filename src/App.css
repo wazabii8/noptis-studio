@@ -13,7 +13,13 @@
 
 .studio-header #logo {
   display: flex;
-  line-height: 0;
+  align-items: center;
+  gap: .4375rem;
+  color: var(--ink);
+  font-size: .9375rem;
+  font-weight: 750;
+  line-height: 1.2;
+  white-space: nowrap;
 }
 
 .studio-header #logo svg {

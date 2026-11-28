@@ -252,7 +252,7 @@ test("production preview migrates local records and safely syncs two independent
   await draft.fill("Unsaved draft");
   const companion = await first.context.newPage();
   await companion.goto(app + "#sync");
-  await companion.getByText("Sync is managed in another Noptis Studio window or tab.").waitFor();
+  await companion.getByText("Sync is managed in another NOPTIS Studio window or tab.").waitFor();
   server.set(numberPath, {...server.files.get(numberPath).document, revision: randomUUID(), data: {value: "Updated elsewhere"}});
   await waitFor(first.page, async () => (await getLocal(first.page, "gidSegments"))[0].value === "Updated elsewhere",
     "automatic polling did not deliver the cloud edit", 25000);

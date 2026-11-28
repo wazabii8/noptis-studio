@@ -124,7 +124,7 @@
   "syncSyncing": "Synchronizing…",
   "syncOffline": "Offline. Changes are saved on this device.",
   "syncError": "Sync needs attention",
-  "syncOtherWindow": "Sync is managed in another Noptis Studio window or tab.",
+  "syncOtherWindow": "Sync is managed in another NOPTIS Studio window or tab.",
   "syncUnsupportedBrowser": "This browser cannot coordinate sync across windows.",
   "syncAuthReturn": "Authorization did not return to the initiating window. Open Synchronization in that window and try again.",
   "syncAuthDenied": "Authorization was canceled or denied.",
